@@ -5,7 +5,7 @@
 I'm an OpenCV maintainer working on the DNN engine, execution architecture, ONNX operator support, and CPU/CUDA performance. As a Senior Computer Vision Engineer at Bigvision, I also build 3D perception systems for reconstruction, localization, and camera–IMU calibration.
 
 <!--STATS:start-->
-So far that's **140 merged pull requests** across the OpenCV organisation and **486** more reviewed.
+So far that's **146 merged pull requests** across the OpenCV organisation and **520** more reviewed.
 <!--STATS:end-->
 
 ## Selected OpenCV contributions
